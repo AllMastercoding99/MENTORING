@@ -1,0 +1,27 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+
+# Java
+*.class
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Reports
+*.html
+*.xml
+*.txt
+
+# Others
+.idea/
+*.iml

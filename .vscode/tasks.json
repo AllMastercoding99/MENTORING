@@ -10,6 +10,16 @@
 				"$java"
 			],
 			"group": "build"
+		},
+		{
+			"label": "Maven Test",
+			"type": "shell",
+			"command": "mvn test",
+			"isBackground": false,
+			"problemMatcher": [
+				"$javac"
+			],
+			"group": "test"
 		}
 	]
 }
